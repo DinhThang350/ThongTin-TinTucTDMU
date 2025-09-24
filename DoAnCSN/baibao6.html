@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <title>Triển khai ghi hình học liệu số cho các học phần Lý luận chính trị</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #fff;
+      color: #222;
+      line-height: 1.6;
+      margin: 0;
+      padding: 20px;
+    }
+
+    /* HEADER */
+    .top-bar {
+      background-color: #003366;
+      color: white;
+      padding: 10px 20px;
+      display: flex;
+      justify-content: space-between;
+      font-size: 14px;
+      align-items: center;
+    }
+    .top-bar a {
+      color: white;
+      text-decoration: none;
+      margin-left: 10px;
+    }
+
+    .header-image {
+      text-align: center;
+      background-color: white;
+      padding: 20px;
+    }
+    .header-image img {
+      max-width: 90%;
+      height: auto;
+      border-radius: 4px;
+    }
+
+    .nav-bar {
+      background-color: #0074d9;
+      text-align: center;
+      padding: 10px 0;
+    }
+    .nav-bar a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 16px;
+    }
+    .nav-bar a:hover {
+      text-decoration: underline;
+    }
+
+    /* NỘI DUNG BÀI VIẾT */
+    .content {
+      max-width: 800px;
+      margin: 30px auto 60px;
+    }
+    h1 {
+      font-size: 26px;
+      color: #222;
+      margin-bottom: 10px;
+    }
+    .author {
+      color: #555;
+      font-style: italic;
+      font-size: 14px;
+      margin-bottom: 30px;
+    }
+    p {
+      margin-bottom: 15px;
+      text-align: justify;
+    }
+    strong {
+      font-weight: 600;
+    }
+
+    /* TIN LIÊN QUAN */
+    .related-news {
+      margin-top: 40px;
+      border-top: 1px solid #ddd;
+      padding-top: 20px;
+    }
+    .related-news h3 {
+      margin-bottom: 20px;
+      color: #0074d9;
+    }
+    .related-item {
+      display: flex;
+      gap: 10px;
+      border: 1px solid #eee;
+      padding: 10px;
+      margin-bottom: 10px;
+      background: #f9f9f9;
+      border-radius: 4px;
+    }
+    .related-item img {
+      width: 100px;
+      height: 70px;
+      object-fit: cover;
+      border-radius: 4px;
+    }
+    .related-text {
+      flex: 1;
+    }
+    .related-title {
+      font-weight: bold;
+      margin-bottom: 5px;
+      color: #0056b3;
+    }
+    .related-title a {
+      text-decoration: none;
+      color: #0056b3;
+    }
+    .related-title a:hover {
+      text-decoration: underline;
+    }
+    .related-desc {
+      font-size: 14px;
+      color: #333;
+    }
+
+    /* FOOTER HÀNH ĐỘNG */
+    .footer-actions {
+      max-width: 800px;
+      margin: 40px auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 14px;
+    }
+    .footer-actions button {
+      background: #eee;
+      border: 1px solid #ccc;
+      padding: 6px 12px;
+      cursor: pointer;
+      border-radius: 4px;
+      font-size: 14px;
+    }
+    .footer-actions button a {
+      text-decoration: none;
+      color: #222;
+    }
+    .footer-actions button:hover {
+      background: #ddd;
+    }
+
+    .social-icons {
+      display: flex;
+      gap: 15px;
+    }
+    .social-icons img {
+      width: 24px;
+      height: 24px;
+      cursor: pointer;
+    }
+
+    /* Responsive cho nhỏ màn hình */
+    @media screen and (max-width: 600px) {
+      .related-item {
+        flex-direction: column;
+        align-items: center;
+      }
+      .related-item img {
+        width: 100%;
+        height: auto;
+      }
+      .related-text {
+        text-align: center;
+      }
+      .footer-actions {
+        flex-direction: column;
+        gap: 15px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <div class="top-bar">
+    <div>Liên hệ: 0858 043 479</div>
+    <div>
+      <a href="login.html">Đăng nhập</a> | <a href="register.html">Đăng ký</a>
+    </div>
+  </div>
+
+  <div class="header-image">
+    <img src="https://lps.haui.edu.vn/media/76/t76801.jpg" alt="Ghi hình học liệu số" />
+  </div>
+
+  <div class="nav-bar">
+    <a href="index.html">Trang chủ</a>
+    <a href="#">Giới thiệu</a>
+    <a href="#">Chính sách</a>
+    <a href="#">Thông báo học vụ</a>
+  </div>
+
+  <!-- NỘI DUNG -->
+  <div class="content">
+    <h1>Triển khai ghi hình học liệu số cho các học phần Lý luận chính trị</h1>
+    <div class="author">Bài viết: Ban Biên tập TDMU - 15/09/2025</div>
+
+    <p>
+      Nhằm nâng cao chất lượng giảng dạy và tạo điều kiện thuận lợi cho sinh viên tiếp cận tài liệu học tập, Trường Đại học Thủ Dầu Một triển khai chương trình ghi hình học liệu số cho các học phần thuộc lĩnh vực Lý luận chính trị.
+    </p>
+
+    <p>
+      Dự án tập trung xây dựng hệ thống video bài giảng chất lượng cao, phục vụ việc học trực tuyến và hỗ trợ giảng dạy kết hợp (blended learning). Các giảng viên đầu ngành sẽ tham gia biên soạn và thu hình các bài giảng trọng tâm, đảm bảo nội dung sát với chương trình đào tạo và phù hợp với đặc thù ngành học.
+    </p>
+
+    <p>
+      Theo <strong>PGS.TS. Lê Thị Hương</strong> – Phó Hiệu trưởng Trường Đại học Thủ Dầu Một: "Việc số hóa học liệu không chỉ giúp sinh viên học tập linh hoạt, mà còn góp phần nâng cao hiệu quả đào tạo, tạo điều kiện cho nhà trường áp dụng các phương pháp giảng dạy hiện đại".
+    </p>
+
+    <p>
+      Hệ thống học liệu số này sẽ được tích hợp trong nền tảng học tập trực tuyến của nhà trường, cung cấp đầy đủ tài liệu hỗ trợ như bài giảng, tài liệu tham khảo và các bài kiểm tra tự động.
+    </p>
+
+    <p>
+      Trường Đại học Thủ Dầu Một cam kết tiếp tục đầu tư và phát triển các giải pháp công nghệ giáo dục nhằm đáp ứng nhu cầu học tập ngày càng đa dạng và nâng cao chất lượng đào tạo toàn diện.
+    </p>
+
+    <p><strong>Chương trình ghi hình học liệu số là bước tiến quan trọng trong hành trình chuyển đổi số giáo dục của nhà trường.</strong></p>
+
+    <!-- TIN LIÊN QUAN -->
+    <div class="related-news">
+      <h3>Tin liên quan</h3>
+
+      <div class="related-item">
+        <img src="images/anh3.jpg" alt="Hội thảo chuyển đổi số" />
+        <div class="related-text">
+          <div class="related-title"><a href="#">Hội thảo chuyển đổi số trong giáo dục đại học</a></div>
+          <div class="related-desc">Trường Đại học Thủ Dầu Một tổ chức hội thảo chuyên đề về chuyển đổi số và ứng dụng công nghệ trong đào tạo...</div>
+        </div>
+      </div>
+
+      <div class="related-item">
+        <img src="images/anh4.jpg" alt="Ứng dụng e-learning" />
+        <div class="related-text">
+          <div class="related-title"><a href="#">Ứng dụng hệ thống e-learning tại Trường Đại học Thủ Dầu Một</a></div>
+          <div class="related-desc">Nhà trường đẩy mạnh ứng dụng nền tảng học trực tuyến, nâng cao hiệu quả giảng dạy và học tập trong thời đại công nghệ...</div>
+        </div>
+      </div>
+
+      <div class="related-item">
+        <img src="images/anh5.jpg" alt="Đào tạo giảng viên" />
+        <div class="related-text">
+          <div class="related-title"><a href="#">Khóa đào tạo giảng viên sử dụng công nghệ số trong giảng dạy</a></div>
+          <div class="related-desc">Giảng viên Trường Đại học Thủ Dầu Một tham gia khóa học nâng cao kỹ năng ứng dụng công nghệ số trong giảng dạy...</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- FOOTER ACTIONS -->
+    <div class="footer-actions">
+      <a href="index.html">← Quay lại</a>
+      <div class="social-icons">
+        <img src="https://tse1.mm.bing.net/th/id/OIP.zaiIl16zqTKDuhYIxeop0wHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Facebook" title="Facebook" />
+        <img src="https://th.bing.com/th/id/R.1fcdfa46f0d86204197199f44c2f2a04?rik=FP5HsWTgkt%2bGuQ&pid=ImgRaw&r=0" alt="Twitter" title="Twitter" />
+        <img src="https://static.vecteezy.com/system/resources/previews/022/648/084/original/email-icon-for-your-website-mobile-presentation-and-logo-design-free-vector.jpg" alt="Email" title="Email" />
+      </div>
+    </div>
+  </div>
+</body>
+</html>

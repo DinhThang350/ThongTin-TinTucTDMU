@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Giới thiệu - Trường Đại học Thủ Dầu Một</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    /* Tối ưu nội dung giới thiệu */
+    .news-item > div {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 20px 0;
+    }
+    .news-item h2 {
+      color: #003366;
+      font-weight: 700;
+      margin-bottom: 8px;
+      font-size: 2rem;
+    }
+    .news-item p.lead {
+      font-size: 1.1rem;
+      color: #555;
+      margin-bottom: 20px;
+    }
+    .intro-section {
+      display: flex;
+      gap: 40px;
+      flex-wrap: wrap;
+      margin-bottom: 30px;
+    }
+    .intro-section > div {
+      flex: 1;
+      min-width: 280px;
+    }
+    .intro-section h3 {
+      color: #0074D9;
+      margin-bottom: 10px;
+      font-size: 1.3rem;
+    }
+    .intro-section p {
+      line-height: 1.6;
+      color: #444;
+      font-size: 1rem;
+    }
+    .values-section ul {
+      list-style: none;
+      padding-left: 0;
+      color: #444;
+      line-height: 1.7;
+      font-size: 1rem;
+    }
+    .values-section li {
+      margin-bottom: 8px;
+      position: relative;
+      padding-left: 20px;
+    }
+    .values-section li::before {
+      content: "•";
+      position: absolute;
+      left: 0;
+      color: #0074D9;
+      font-weight: bold;
+    }
+    .contact-section {
+      background: #f0f8ff;
+      padding: 20px;
+      border-left: 5px solid #0074D9;
+      border-radius: 4px;
+      margin-bottom: 30px;
+      font-size: 1rem;
+      color: #333;
+    }
+    .contact-section a {
+      color: #003366;
+      text-decoration: none;
+    }
+    .contact-section a:hover {
+      text-decoration: underline;
+    }
+    .thank-you {
+      color: #555;
+      font-style: italic;
+      font-size: 0.9rem;
+      text-align: center;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Topbar -->
+  <div class="topbar">
+    <div class="container">
+      <div class="left">
+        <a href="mailto:contact@tdmu.edu.vn">Liên hệ: contact@tdmu.edu.vn</a>
+      </div>
+      <div class="right">
+        <a href="login.html">Đăng nhập</a> | <a href="register.html">Đăng ký</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header với banner -->
+  <header class="header">
+    <img src="images/tdmu.jpg" alt="Banner TDMU" class="logo" />
+  </header>
+
+  <!-- Navbar -->
+  <nav class="nav">
+    <div class="container">
+      <a href="index.html">Trang chủ</a>
+      <a href="gioithieu.html" class="active">Giới thiệu</a>
+      <a href="chinhsach.html">Chính sách</a>
+      <a href="thongbaohocvu.html">Thông báo học vụ</a>
+    </div>
+  </nav>
+
+  <!-- Main Layout -->
+  <div class="container main">
+
+    <!-- Nội dung Giới thiệu -->
+    <section class="news">
+      <article class="news-item">
+        <div>
+          <h2>Chào mừng đến với Trường Đại học Thủ Dầu Một</h2>
+          <p class="lead">
+            Nơi khởi nguồn của tri thức và sáng tạo – Hành trình phát triển bền vững cùng bạn.
+          </p>
+
+          <section class="intro-section">
+            <div>
+              <h3>🎓 Sứ mệnh của chúng tôi</h3>
+              <p>
+                Trường Đại học Thủ Dầu Một cam kết đào tạo nguồn nhân lực chất lượng cao, phát triển nghiên cứu khoa học, phục vụ cộng đồng và thúc đẩy đổi mới sáng tạo.
+              </p>
+            </div>
+            <div>
+              <h3>🚀 Tầm nhìn tương lai</h3>
+              <p>
+                Trở thành trường đại học đa ngành, hiện đại, dẫn đầu khu vực trong đào tạo, nghiên cứu và chuyển giao công nghệ vào năm 2030.
+              </p>
+            </div>
+          </section>
+
+          <section class="values-section">
+            <h3>🌟 Giá trị cốt lõi</h3>
+            <ul>
+              <li>Chất lượng đào tạo và nghiên cứu được đảm bảo và không ngừng nâng cao.</li>
+              <li>Tôn trọng sự đa dạng, sáng tạo và hợp tác trong môi trường học tập.</li>
+              <li>Cam kết phục vụ xã hội và phát triển bền vững.</li>
+              <li>Xây dựng môi trường học tập thân thiện, hiện đại và hỗ trợ tối đa sinh viên.</li>
+            </ul>
+          </section>
+
+          <section class="contact-section">
+            <h3>📞 Liên hệ nhanh</h3>
+            <p><strong>Email:</strong> <a href="mailto:contact@tdmu.edu.vn">contact@tdmu.edu.vn</a></p>
+            <p><strong>Điện thoại:</strong> <a href="tel:0858043479">0858 043 479</a></p>
+            <p><strong>Địa chỉ:</strong> 60A, Đại lộ Bình Dương, Phường Hiệp Thành, TP. Thủ Dầu Một, Bình Dương</p>
+          </section>
+
+          <p class="thank-you">
+            Cảm ơn bạn đã quan tâm và đồng hành cùng Trường Đại học Thủ Dầu Một trên con đường phát triển tri thức và đổi mới sáng tạo.
+          </p>
+        </div>
+      </article>
+    </section>
+
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>© 2025 Trường Đại học Thủ Dầu Một</p>
+    </div>
+  </footer>
+
+</body>
+</html>

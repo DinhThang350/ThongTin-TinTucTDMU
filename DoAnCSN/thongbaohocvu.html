@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Thông báo học vụ - Trường Đại học Thủ Dầu Một</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    /* Style riêng cho trang thông báo học vụ */
+    .news-item > div {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 20px 0;
+    }
+    .news-item h2 {
+      color: #004080;
+      font-weight: 700;
+      margin-bottom: 10px;
+      font-size: 2rem;
+    }
+    .news-item p.lead {
+      font-size: 1.1rem;
+      color: #555;
+      margin-bottom: 25px;
+      line-height: 1.5;
+    }
+    .notice-section {
+      margin-bottom: 30px;
+    }
+    .notice-section h3 {
+      color: #0074D9;
+      margin-bottom: 15px;
+      font-size: 1.5rem;
+      border-bottom: 2px solid #0074D9;
+      padding-bottom: 6px;
+    }
+    .notice-list {
+      list-style-type: none;
+      padding-left: 0;
+      font-size: 1rem;
+      color: #444;
+      line-height: 1.6;
+    }
+    .notice-list li {
+      margin-bottom: 15px;
+      padding-left: 20px;
+      position: relative;
+    }
+    .notice-list li::before {
+      content: "📢";
+      position: absolute;
+      left: 0;
+      color: #0074D9;
+      font-size: 1.2rem;
+      line-height: 1;
+    }
+    .contact-section {
+      background: #f0f8ff;
+      padding: 20px;
+      border-left: 5px solid #0074D9;
+      border-radius: 4px;
+      margin-top: 40px;
+      font-size: 1rem;
+      color: #333;
+    }
+    .contact-section a {
+      color: #004080;
+      text-decoration: none;
+    }
+    .contact-section a:hover {
+      text-decoration: underline;
+    }
+    .footer-note {
+      font-style: italic;
+      color: #666;
+      text-align: center;
+      margin-top: 25px;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Topbar -->
+  <div class="topbar">
+    <div class="container">
+      <div class="left">
+        <a href="mailto:contact@tdmu.edu.vn">Liên hệ: contact@tdmu.edu.vn</a>
+      </div>
+      <div class="right">
+        <a href="login.html">Đăng nhập</a> | <a href="register.html">Đăng ký</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header với banner -->
+  <header class="header">
+    <img src="images/tdmu.jpg" alt="Banner TDMU" class="logo" />
+  </header>
+
+  <!-- Navbar -->
+  <nav class="nav">
+    <div class="container">
+      <a href="index.html">Trang chủ</a>
+      <a href="gioithieu.html">Giới thiệu</a>
+      <a href="chinhsach.html">Chính sách</a>
+      <a href="thongbaohocvu.html" class="active">Thông báo học vụ</a>
+    </div>
+  </nav>
+
+  <!-- Main Layout -->
+  <div class="container main">
+
+    <!-- Nội dung Thông báo học vụ -->
+    <section class="news">
+      <article class="news-item">
+        <div>
+          <h2>Thông báo học vụ mới nhất</h2>
+          <p class="lead">
+            Các thông báo quan trọng liên quan đến công tác học vụ, lịch thi, đăng ký môn học và các quy định mới dành cho sinh viên.
+          </p>
+
+          <section class="notice-section">
+            <h3>Thông báo về lịch đăng ký học kỳ 2025-2026</h3>
+            <ul class="notice-list">
+              <li>Thời gian đăng ký học kỳ: từ 01/10/2025 đến 10/10/2025.</li>
+              <li>Sinh viên cần chuẩn bị đầy đủ hồ sơ và kiểm tra thông tin trước khi đăng ký.</li>
+              <li>Liên hệ phòng Đào tạo để được hỗ trợ nếu có khó khăn trong quá trình đăng ký.</li>
+            </ul>
+          </section>
+
+          <section class="notice-section">
+            <h3>Thông báo về lịch thi cuối kỳ</h3>
+            <ul class="notice-list">
+              <li>Kỳ thi cuối kỳ sẽ diễn ra từ 20/12/2025 đến 30/12/2025.</li>
+              <li>Sinh viên phải có mặt đúng giờ và tuân thủ quy định thi nghiêm túc.</li>
+              <li>Danh sách phòng thi và lịch thi được cập nhật trên website chính thức của trường.</li>
+            </ul>
+          </section>
+
+          <section class="notice-section">
+            <h3>Quy định mới về học phí và hỗ trợ sinh viên</h3>
+            <ul class="notice-list">
+              <li>Áp dụng chính sách miễn, giảm học phí theo nghị định mới của Chính phủ từ học kỳ này.</li>
+              <li>Thông tin chi tiết về hồ sơ hỗ trợ học phí được đăng tải trên trang web trường.</li>
+              <li>Sinh viên thuộc diện chính sách cần liên hệ phòng Chính sách để làm thủ tục.</li>
+            </ul>
+          </section>
+
+          <section class="contact-section">
+            <h3>📞 Liên hệ phòng học vụ</h3>
+            <p><strong>Email:</strong> <a href="mailto:hocvu@tdmu.edu.vn">hocvu@tdmu.edu.vn</a></p>
+            <p><strong>Điện thoại:</strong> <a href="tel:0858043480">0858 043 480</a></p>
+            <p><strong>Phòng Đào tạo và Công tác sinh viên</strong></p>
+          </section>
+
+          <p class="footer-note">
+            Vui lòng theo dõi thường xuyên để cập nhật các thông báo mới nhất từ nhà trường!
+          </p>
+        </div>
+      </article>
+    </section>
+
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>© 2025 Trường Đại học Thủ Dầu Một</p>
+    </div>
+  </footer>
+
+</body>
+</html>
